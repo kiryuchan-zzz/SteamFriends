@@ -16,8 +16,7 @@
 
 | Avatar                                                                            | Name                        | steamid                                                                     | is_friend   | BFD                 | Remark   | removed_time        |
 |:----------------------------------------------------------------------------------|:----------------------------|:----------------------------------------------------------------------------|:------------|:--------------------|:---------|:--------------------|
-| ![](https://avatars.steamstatic.com/d41abd4be0b3769e1919802da758591a11639b13.jpg) | Felix_SYS                   | [76561199384218136](https://steamcommunity.com/profiles/76561199384218136/) | ❌           | 2022-08-14 01:06:38 |          | 2026-12-17 08:44:32 |
-| ![](https://avatars.steamstatic.com/ef15d4fa577672454e11c4dc5fbfa9fc71722ede.jpg) | ROOT                        | [76561199211756935](https://steamcommunity.com/profiles/76561199211756935/) | ❌           | 2021-10-02 11:23:03 |          | 2026-12-17 08:44:32 |
+
 | ![](https://avatars.steamstatic.com/7b9f275e91b7768e6c0b2699a0fed8b0241e6e14.jpg) | 超级无敌saber可爱殿下               | [76561199287150204](https://steamcommunity.com/profiles/76561199287150204/) | ✅           | 2026-09-15 21:22:13 |          |                     |
 | ![](https://avatars.steamstatic.com/dde9a357945e4b122243c7e803e24ae70944c136.jpg) | 埃特拉小猫                       | [76561199367320512](https://steamcommunity.com/profiles/76561199367320512/) | ✅           | 2026-09-29 18:07:12 |          |                     |
 | ![](https://avatars.steamstatic.com/648170ac1e570b6a06c35ab8150f508b42acff72.jpg) | MISAKAdeTOUMA               | [76561199170872822](https://steamcommunity.com/profiles/76561199170872822/) | ✅           | 2026-10-29 13:48:30 |          |                     |
